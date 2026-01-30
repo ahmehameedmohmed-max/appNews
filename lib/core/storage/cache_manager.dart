@@ -1,0 +1,3 @@
+class CacheManager {
+  void clear() {}
+}

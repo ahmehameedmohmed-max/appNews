@@ -1,0 +1,3 @@
+class SignalingClient {
+  void connect() {}
+}
